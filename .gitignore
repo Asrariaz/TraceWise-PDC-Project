@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Dataset — bara hai, GitHub par mat daalo
+data/
+*.parquet
+*.csv
+
+# Results (optional — agar chaho toh rakh sakte ho)
+# results/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Cache
+.cache/

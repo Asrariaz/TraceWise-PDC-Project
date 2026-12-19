@@ -1,0 +1,50 @@
+{
+  "dataset": {
+    "n_cases": 375,
+    "n_services": 14,
+    "service_names": [
+      "PassthroughCluster",
+      "adservice",
+      "cartservice",
+      "checkoutservice",
+      "currencyservice",
+      "emailservice",
+      "frontend",
+      "frontend-external",
+      "main",
+      "paymentservice",
+      "productcatalogservice",
+      "recommendationservice",
+      "redis",
+      "shippingservice"
+    ],
+    "has_truth": 375
+  },
+  "sequential": {
+    "time": 13.70431070000086,
+    "accuracy": {
+      "1": 0.36,
+      "3": 0.6186666666666667
+    }
+  },
+  "parallel": [
+    {
+      "workers": 2,
+      "time": 19.53070889999981,
+      "speedup": 0.7016801474113925,
+      "efficiency": 0.35084007370569625,
+      "top1": 0.36,
+      "top3": 0.6186666666666667,
+      "parity": true
+    },
+    {
+      "workers": 4,
+      "time": 21.970946800000092,
+      "speedup": 0.6237469338372256,
+      "efficiency": 0.1559367334593064,
+      "top1": 0.36,
+      "top3": 0.6186666666666667,
+      "parity": true
+    }
+  ]
+}
